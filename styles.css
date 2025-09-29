@@ -1,0 +1,15 @@
+.table-dark {
+  background-color: #343a40 !important; /* gris oscuro Bootstrap */
+  color: #ffeb3b !important;           /* texto amarillo */
+}
+.btn-success {
+  background-color: #e91e63 !important; /* fucsia */
+  border-color: #e91e63 !important;
+}
+.btn-success:hover {
+  background-color: #c2185b !important; /* fucsia oscuro al pasar el mouse */
+  border-color: #c2185b !important;
+}
+body {
+  background-color: #f0f8ff; /* azul claro */
+}
